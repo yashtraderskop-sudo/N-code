@@ -1,0 +1,6 @@
+{
+  "name": "N-Code Generator",
+  "description": "एक अँड्रॉइड कॅल्क्युलेटर आणि कोड जनरेटर ॲप्लिकेशन जो तुमच्या संख्यांना अल्फाबेट कोडिंग स्ट्रक्चरमध्ये रूपांतरीत करतो.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
